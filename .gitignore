@@ -1,0 +1,23 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Файл, который не должен попасть в репозиторий
+do_not_push_me.py
+
+# Системные файлы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.dylib
+*.dll
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
